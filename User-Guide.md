@@ -25,15 +25,32 @@ Users can provide within the metadata menu detailed information such as:
 - Process detailed description   
 
 ### Nodes 
+Nodes can be dragged and dropped on the canvas. Creating a workflow to describe the food processes  
 
 #### Ingredients Node
 
-In the Ingredients Node, multiple ingredients can be defined by the user. The ingredients can be selected via our default set of ingredients set or the FoodOn Terms. The purpose of the ingredient node is to specify the start amount or fraction of each ingredient ending up food product.
-
+In the Ingredients Node, multiple ingredients can be defined by the user. The ingredients can be selected via our default set of ingredients or FoodOn Terms. The purpose of the ingredient node is to specify the start amount or fraction of each ingredient ending up in the food product.
 
 
 #### Product Node
+The Product Node is automatically filled out and has the same name as the Workflow Name. 
 
 #### Process Nodes
+These Nodes can be used to describe a Food Process, such as mixing or heating with its physical parameters. The User can add additional input and outputs to each of the nodes.
+  
+Therefore, the following metadata can be entered: 
+Name:
+- Predefined list for Processes 
+Duration: 
+- Time of the process (sek, min, h)
+
+Parameter:
+- Physical Process parameter which can be relevant for the 
+
+Further Parameter:
+- probide the user the possibility to add additional parameters which can be relevant for the processing step
 
 #### Sub Workflow Node
+
+Some processes in a production cycle can be the same for various food products. Users can add connections to repetitive process workflows with this node. 
+To do that, it is necessary that the user creates their subprocess with the app. Download the JSON and upload the subprocess in the workflow.
