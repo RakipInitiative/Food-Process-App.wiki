@@ -1,5 +1,6 @@
 # User Guide
 
+This User Guide will describe you in detail the functionalities of the Food Process App.
 The App follows a pipeline principle where processes, ingredients, and products are declared as nodes. These nodes are connected via edges demonstrating the flow from the beginning as ingredient, to its processing and ending with the output as a product.
 
 ## Structure of the User Interface
