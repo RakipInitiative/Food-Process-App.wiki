@@ -9,7 +9,16 @@ On the right side is the settings view for nodes, which is changing according to
 
 
 ## Main Menu
-On top of the main menu under the BfR Logo is the Metdata menu. useres can here provide detailed Information such as:
+The Main menu has the following features: 
+- Description of Metadata
+- Node repository 
+- Send to API
+- Save
+- Load
+
+### Metadata menu 
+
+Users can provide within the metadata menu detailed information such as:
 - Workflow Name
 - Author
 - Reference
@@ -19,8 +28,7 @@ On top of the main menu under the BfR Logo is the Metdata menu. useres can here 
 
 #### Ingredients Node
 
-In the Ingredients Node multiple ingredients can be defined.
-The purpose of the ingredient node is to specify the start amount or fraction of each ingredient ending up food or feed commodity.
+In the Ingredients Node, multiple ingredients can be defined by the user. The ingredients can be selected via our default set of ingredients set or the FoodOn Terms. The purpose of the ingredient node is to specify the start amount or fraction of each ingredient ending up food product.
 
 
 
