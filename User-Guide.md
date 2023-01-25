@@ -60,6 +60,9 @@ Parameter:
 Further Parameter:
 - Provide the user the possibility to add additional parameters which can be relevant for the processing step
 
+![grafik](https://user-images.githubusercontent.com/10764035/214569061-e5c1f564-0631-43cc-883f-d6ea4105d747.png)
+
+
 #### Sub Workflow Node
 
 Some processes in a production cycle can be the same for various food products. Users can add connections to repetitive process workflows with this node. 
