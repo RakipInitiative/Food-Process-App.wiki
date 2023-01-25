@@ -8,6 +8,11 @@ The food process app consists of three parts, on the left side is the main menu,
 On the right side is the settings view for nodes, which is changing according to the specific nodes you choose.  
 
 
+![Screenshot 2023-01-25 134647](https://user-images.githubusercontent.com/10764035/214567197-9c00dcd7-6c02-4dbc-8e3e-f7b4380f0f37.jpg)
+
+_Figure 1_ Start Screen of the Food Process Lab App
+
+
 ## Main Menu
 The Main menu has the following features: 
 - Description of Metadata
