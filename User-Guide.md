@@ -16,6 +16,7 @@ _Figure 1_ Start screen of the food process lab app
 ## Main Menu
 The Main menu has the following features: 
 - Description of Metadata
+- Settings
 - Node repository 
 - Send to API
 - Save
@@ -28,6 +29,13 @@ Users can provide within the metadata menu detailed information such as:
 - Author
 - Reference
 - Process detailed description   
+
+![Screenshot 2023-01-25 135842](https://user-images.githubusercontent.com/10764035/214569646-d3b54fc7-01c6-4f45-9930-ed585fa119ce.jpg)
+
+
+### Settings
+
+In Settings, users can upload custom ingredients files, which then can use to add new ingedients
 
 ### Nodes 
 Nodes can be dragged and dropped on the canvas. The nodes can then be connected via edges to demonstrate the relation between each node.   
