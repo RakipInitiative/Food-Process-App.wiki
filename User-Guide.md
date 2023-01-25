@@ -35,10 +35,13 @@ Nodes can be dragged and dropped on the canvas. The nodes can then be connected 
 #### Ingredients Node
 
 In the Ingredients Node, multiple ingredients can be defined by the user. The ingredients can be selected via our default set of ingredients or FoodOn Terms. The purpose of the ingredient node is to specify the start amount or fraction of each ingredient ending up in the food product.
-
+![Screenshot 2023-01-25 135157](https://user-images.githubusercontent.com/10764035/214568174-d45ac3ca-d631-460e-86fb-109ad09bef0a.jpg)
 
 #### Product Node
 The Product Node is automatically filled out and has the same description as the workflow name. 
+
+![Screenshot 2023-01-25 135137](https://user-images.githubusercontent.com/10764035/214568171-4689af83-f036-441c-a329-9f1c7fd2d47d.jpg)
+
 
 #### Process Nodes
 These Nodes can be used to describe a Food Process, such as mixing or heating with its physical parameters. The User can add additional input and outputs to each of the nodes.
@@ -61,4 +64,5 @@ Further Parameter:
 Some processes in a production cycle can be the same for various food products. Users can add connections to repetitive process workflows with this node. 
 To do that, it is necessary that the user creates their subprocess with the app. Download the JSON and upload the subprocess in the workflow.
 
+![Screenshot 2023-01-25 135118](https://user-images.githubusercontent.com/10764035/214568169-55cc7978-b862-4f86-83ef-66d473e4e492.jpg)
 
