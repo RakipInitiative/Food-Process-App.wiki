@@ -7,14 +7,25 @@ The App follows a pipeline principle where processes, ingredients, and products 
 The food process Web app consists of three parts, on the left side is the main menu, in the middle is the canvas area to create food processes. 
 On the right side is the settings view for nodes, which is changing according to the specific nodes you choose.  
 
-## Nodes 
 
-### Ingredients Node
+## Main Menu
+On top of the main menu under the BfR Logo is the Metdata menu. useres can here provide detailed Information such as:
+- Workflow Name
+- Author
+- Reference
+- Process detailed description   
+
+### Nodes 
+
+#### Ingredients Node
+
+In the Ingredients Node multiple ingredients can be defined.
+The purpose of the ingredient node is to specify the start amount or fraction of each ingredient ending up food or feed commodity.
 
 
 
-### Product Node
+#### Product Node
 
-### Process Nodes
+#### Process Nodes
 
-### Sub Workflow Node
+#### Sub Workflow Node
