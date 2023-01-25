@@ -10,7 +10,7 @@ On the right side is the settings view for nodes, which is changing according to
 
 ![Screenshot 2023-01-25 134647](https://user-images.githubusercontent.com/10764035/214567197-9c00dcd7-6c02-4dbc-8e3e-f7b4380f0f37.jpg)
 
-_Figure 1_ Start Screen of the Food Process Lab App
+_Figure 1_ Start screen of the food process lab app
 
 
 ## Main Menu
