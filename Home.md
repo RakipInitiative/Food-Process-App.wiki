@@ -8,7 +8,7 @@
 ## Features
 - Graphical description of food processes and related physical properties
 - Controlled vocabularies for processing steps, ingredients, and physical entities
-- Integration of FoodOn (https://foodon.org/) for predefined Ingredients.
-- Integration of own ingrednients
+- Integration of FoodOn (https://foodon.org/) for predefined ingredients.
+- Integration of own ingredients
 - Upload, Download and sharing of processes via JSON
 
