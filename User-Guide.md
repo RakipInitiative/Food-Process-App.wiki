@@ -35,10 +35,12 @@ Users can provide within the metadata menu detailed information such as:
 
 ### Settings
 
-In Settings, users can upload custom ingredients files, which then can use to add new ingedients
+In Settings, users can upload custom ingredients files, which then can use to add new ingredients.
+![Screenshot 2023-01-25 135903](https://user-images.githubusercontent.com/10764035/214572234-4c4a4bb5-61fd-4e12-b79b-bb8193a3613a.jpg)
 
 ### Nodes 
 Nodes can be dragged and dropped on the canvas. The nodes can then be connected via edges to demonstrate the relation between each node.   
+![Screenshot 2023-01-25 135903](https://user-images.githubusercontent.com/10764035/214572234-4c4a4bb5-61fd-4e12-b79b-bb8193a3613a.jpg)
 
 #### Ingredients Node
 
