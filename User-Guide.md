@@ -35,6 +35,7 @@ Nodes can be dragged and dropped on the canvas. The nodes can then be connected 
 #### Ingredients Node
 
 In the Ingredients Node, multiple ingredients can be defined by the user. The ingredients can be selected via our default set of ingredients or FoodOn Terms. The purpose of the ingredient node is to specify the start amount or fraction of each ingredient ending up in the food product.
+
 ![Screenshot 2023-01-25 135157](https://user-images.githubusercontent.com/10764035/214568174-d45ac3ca-d631-460e-86fb-109ad09bef0a.jpg)
 
 #### Product Node
