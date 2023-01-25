@@ -1,6 +1,7 @@
 # Food Process App
+2. [User Guide]((https://github.com/RakipInitiative/Food-Process-App/wiki/User-Guide))
 1. [Developer Guide](https://github.com/RakipInitiative/Food-Process-App/wiki/Installation-Guide)
-2. [User Guide]
+
 
 
 
