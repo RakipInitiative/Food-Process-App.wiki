@@ -7,8 +7,8 @@ The App: https://rakipinitiative.github.io/Food-Process-App/
 
 ## Background 
 
-  
-
+The food process web app was developed to describe processes and properties in food and feed chains in a graphical interface.
+The purpose of the application is to collect information of food processes for Quantitative Microbial Risk Assessment(QMRA). 
 
 ## Features
 - Graphical description of food processes and related physical properties
